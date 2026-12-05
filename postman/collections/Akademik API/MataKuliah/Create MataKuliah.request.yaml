@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/matakuliah"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "nama": "Jaringan Komputer",
+      "kode": "IF303",
+      "namaDosen": "Dr. Rina",
+      "imageUrl": "https://example.com/img/net.jpg"
+    }
+order: 1000

@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/mahasiswa/6"
+method: DELETE
+headers:
+  Content-Type: application/json
+order: 4000

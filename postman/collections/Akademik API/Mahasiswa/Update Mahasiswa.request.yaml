@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/mahasiswa/1"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "nama": "Andi Pratama Updated"
+    }
+order: 3000

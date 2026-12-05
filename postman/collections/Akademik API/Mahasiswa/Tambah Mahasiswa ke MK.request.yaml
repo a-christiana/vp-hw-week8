@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/mahasiswa/3/matakuliah"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "matakuliahId": 1,
+      "tanggalKelas": "2026-12-22",
+      "jamKelas": "13:00"
+    }
+order: 5000

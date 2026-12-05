@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/matakuliah/1/jadwal"
+method: GET
+headers:
+  Content-Type: application/json
+order: 3000
